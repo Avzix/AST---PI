@@ -1,0 +1,27 @@
+{
+  "project": "AST-PI-control-operativo",
+  "modality": "PPC",
+  "owner": "Avzix",
+  "repo": "https://github.com/Avzix/AST---PI.git",
+  "scope": {
+    "mvp_flows": ["F1","F2","F3","F4","F5","F6"],
+    "in_scope": ["2 PWA (trabajador/admin)", "API REST", "BD", "RBAC", "auditoria", "importacion Excel anonimizado"],
+    "out_of_scope": ["GPS tiempo real", "OCR", "integracion bancaria/SII/ERP", "offline total", "app nativa", "multiempresa"]
+  },
+  "baseline": {
+    "sources": ["OP AST FEBRERO 2026.xlsx", "OP AST MARZO 2026.xlsx"],
+    "metrics_script": "scripts/measure_excel_baseline.py",
+    "k_operations": 30
+  },
+  "targets": {
+    "rf": 18,
+    "rnf": 8,
+    "acceptance_tests": 28,
+    "additional_verifications": 7,
+    "coverage_backend_min": 0.70,
+    "p95_seconds_max": 2.0,
+    "unauthorized_accesses": 0,
+    "audit_critical_events_pct": 100
+  },
+  "actors": ["AC-CHO","AC-MEC","AC-SUP","AC-ADM"]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "archivo": "OP AST FEBRERO 2026.xlsx",
+    "sha256": "34daf6bc26b8f4836de61c6daed2d4de8453ff8b8890175a0cd8ff0ce016fe05",
+    "hojas": [
+      "INTER",
+      "MB ACTROS",
+      "MB NARANJO",
+      "CONS",
+      "DIESEL",
+      "TARIFAS",
+      "NODOS"
+    ],
+    "n_hojas": 7,
+    "filas_no_vacias_INTER": 27,
+    "filas_no_vacias_MB ACTROS": 29,
+    "filas_no_vacias_MB NARANJO": 29,
+    "filas_no_vacias_CONS": 10,
+    "filas_no_vacias_DIESEL": 20,
+    "filas_no_vacias_TARIFAS": 51,
+    "filas_no_vacias_NODOS": 22,
+    "diesel_registros": 15,
+    "diesel_litros_total": 5261.78,
+    "diesel_total_clp": 4811411.0,
+    "diesel_costo_l_promedio": 914.41,
+    "diesel_folios_duplicados": 0,
+    "diesel_rut_vacio": 15,
+    "diesel_rut_vacio_pct": 100.0,
+    "diesel_columnas": [
+      "PATENTE",
+      "RUT",
+      "RAZON SOCIAL",
+      "FOLIO",
+      "FECHA",
+      "$/LT",
+      "LT",
+      "NETO ",
+      "IVA",
+      "IMP.ESP",
+      "TOTAL",
+      "REC ESP",
+      "REAL"
+    ],
+    "diesel_por_equipo": {
+      "EQ-7D8C": {
+        "count": 8,
+        "litros": 3024.79,
+        "total": 2770050.0
+      },
+      "EQ-0E1A": {
+        "count": 4,
+        "litros": 1560.36,
+        "total": 1423053.0
+      },
+      "EQ-A601": {
+        "count": 3,
+        "litros": 676.63,
+        "total": 618308.0
+      }
+    },
+    "cons_diesel_real_clp": 3574014.0,
+    "cons_ingreso_total_clp": 14563370.0,
+    "delta_diesel_vs_cons_clp": 1237397.0,
+    "delta_diesel_vs_cons_pct": 34.62
+  },
+  {
+    "archivo": "OP AST MARZO 2026.xlsx",
+    "sha256": "64c0efdc6fbcdc089a8c3f864ef479965e686506859a822b72fd7e48548f2fd1",
+    "hojas": [
+      "INTER",
+      "MB ACTROS",
+      "MB NARANJO",
+      "DIESEL",
+      "CONS",
+      "TARIFAS",
+      "NODOS",
+      "Resumen Tesoro"
+    ],
+    "n_hojas": 8,
+    "filas_no_vacias_INTER": 32,
+    "filas_no_vacias_MB ACTROS": 33,
+    "filas_no_vacias_MB NARANJO": 27,
+    "filas_no_vacias_DIESEL": 27,
+    "filas_no_vacias_CONS": 11,
+    "filas_no_vacias_TARIFAS": 51,
+    "filas_no_vacias_NODOS": 22,
+    "filas_no_vacias_Resumen Tesoro": 22,
+    "diesel_registros": 22,
+    "diesel_litros_total": 8291.0,
+    "diesel_total_clp": 8732697.0,
+    "diesel_costo_l_promedio": 1053.27,
+    "diesel_folios_duplicados": 0,
+    "diesel_rut_vacio": 22,
+    "diesel_rut_vacio_pct": 100.0,
+    "diesel_columnas": [
+      "PATENTE",
+      "RUT",
+      "RAZON SOCIAL",
+      "FOLIO",
+      "FECHA",
+      "$/LT",
+      "LT",
+      "NETO ",
+      "IVA",
+      "IMP.ESP",
+      "TOTAL",
+      "REC ESP",
+      "REAL"
+    ],
+    "diesel_por_equipo": {
+      "EQ-7D8C": {
+        "count": 11,
+        "litros": 4043.0,
+        "total": 4236806.0
+      },
+      "EQ-0E1A": {
+        "count": 8,
+        "litros": 3514.0,
+        "total": 3817264.0
+      },
+      "EQ-A601": {
+        "count": 2,
+        "litros": 404.0,
+        "total": 372369.0
+      },
+      "EQ-530B": {
+        "count": 1,
+        "litros": 330.0,
+        "total": 306258.0
+      }
+    },
+    "cons_diesel_real_clp": 7554081.0,
+    "cons_ingreso_total_clp": 19785360.0,
+    "delta_diesel_vs_cons_clp": 1178616.0,
+    "delta_diesel_vs_cons_pct": 15.6
+  }
+]

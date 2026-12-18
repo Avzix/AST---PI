@@ -1,0 +1,24 @@
+# Datos sensibles/originales (mantener solo versión anonimizada en evidence/)
+OP AST *.xlsx
+*.xls
+*.xlsx
+!evidence/baseline_excel/diesel_anonimizado.csv
+!evidence/baseline_excel/OP_AST_MARZO_2026_ANONIMIZADO.xlsx
+
+# Python / env
+*.pyc
+__pycache__/
+.venv/
+venv/
+.env
+.env.*
+*.sqlite
+*.db
+.pytest_cache/
+node_modules/
+dist/
+.coverage
+
+# OS / temp
+.DS_Store
+/tmp/

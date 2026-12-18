@@ -1,0 +1,3 @@
+archivo,sha256,n_hojas,diesel_registros,diesel_litros_total,diesel_total_clp,diesel_costo_l_promedio,diesel_folios_duplicados,diesel_rut_vacio,diesel_rut_vacio_pct,cons_diesel_real_clp,cons_ingreso_total_clp,delta_diesel_vs_cons_clp,delta_diesel_vs_cons_pct
+OP AST FEBRERO 2026.xlsx,34daf6bc26b8f4836de61c6daed2d4de8453ff8b8890175a0cd8ff0ce016fe05,7,15,5261.78,4811411.0,914.41,0,15,100.0,3574014.0,14563370.0,1237397.0,34.62
+OP AST MARZO 2026.xlsx,64c0efdc6fbcdc089a8c3f864ef479965e686506859a822b72fd7e48548f2fd1,8,22,8291.0,8732697.0,1053.27,0,22,100.0,7554081.0,19785360.0,1178616.0,15.6
