@@ -1,0 +1,1 @@
+{"name":"ast-ppc","private":true,"type":"module","scripts":{"build":"vite build app-trabajador --base=/app-trabajador/ && vite build app-admin --base=/app-admin/","test:browser":"node tests/browser.mjs"},"dependencies":{"react":"19.2.1","react-dom":"19.2.1"},"devDependencies":{"vite":"7.3.1","playwright-core":"1.66.1"}}
