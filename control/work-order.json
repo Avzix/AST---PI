@@ -5,13 +5,21 @@
   "repo": "https://github.com/Avzix/AST---PI.git",
   "scope": {
     "mvp_flows": ["F1","F2","F3","F4","F5","F6"],
-    "in_scope": ["2 PWA (trabajador/admin)", "API REST", "BD", "RBAC", "auditoria", "importacion Excel anonimizado"],
+    "deliverables": ["PWA Trabajador", "PWA Administración"],
+    "shared_infrastructure": ["API REST FastAPI", "Base de datos SQLite"],
+    "in_scope": ["RBAC", "auditoría", "carga del extracto de Excel seudonimizado"],
     "out_of_scope": ["GPS tiempo real", "OCR", "integracion bancaria/SII/ERP", "offline total", "app nativa", "multiempresa"]
   },
   "baseline": {
     "sources": ["OP AST FEBRERO 2026.xlsx", "OP AST MARZO 2026.xlsx"],
-    "metrics_script": "scripts/measure_excel_baseline.py",
-    "k_operations": 30
+    "metrics_script": "scripts/measure_excel_baseline.py"
+  },
+  "oe5_comparison": {
+    "metric": "Tiempo de llenado de los campos de una carga de combustible, sin incluir el guardado",
+    "pairs": 15,
+    "individual_timings": 30,
+    "evidence_csv": "evidence/baseline_excel/cronometraje_excel_mvp.csv",
+    "protocol": "docs/08_ejecucion_mediciones.md"
   },
   "targets": {
     "rf": 18,

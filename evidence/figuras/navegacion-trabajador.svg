@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#51697a"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}</style><rect width="100%" height="100%" fill="white"/>
+<text x="490" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#172634">Árbol de navegación — PWA Trabajador</text>
+<rect x="415" y="55" width="150" height="50" rx="8" ry="8" fill="#f8fafc" stroke="#35516b" stroke-width="1.2"/>
+<text x="490.0" y="77" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Inicio / Login</text>
+<text x="490.0" y="95" text-anchor="middle" font-size="10.5" fill="#223">Selección por rol</text>
+<rect x="140" y="150" width="200" height="55" rx="8" ry="8" fill="#fff7ed" stroke="#b46a2a" stroke-width="1.2"/>
+<text x="240.0" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Perfil CHO</text>
+<text x="240.0" y="190" text-anchor="middle" font-size="10.5" fill="#223">Chofer</text>
+<rect x="640" y="150" width="200" height="55" rx="8" ry="8" fill="#fff7ed" stroke="#b46a2a" stroke-width="1.2"/>
+<text x="740.0" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Perfil MEC</text>
+<text x="740.0" y="190" text-anchor="middle" font-size="10.5" fill="#223">Mecánico</text>
+<line x1="490" y1="105" x2="240" y2="150" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="490" y1="105" x2="740" y2="150" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="40" y="250" width="130" height="60" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="105.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Registrar combustible</text>
+<text x="105.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">CU-02 RF-01/02</text>
+<rect x="190" y="250" width="130" height="60" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="255.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Mis cargas + filtro</text>
+<text x="255.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">CU-03 RF-03</text>
+<rect x="340" y="250" width="130" height="60" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="405.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Registrar gasto\n+ mis gastos</text>
+<text x="405.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">CU-04/05 RF-04..06</text>
+<rect x="620" y="250" width="150" height="60" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="695.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Mis tareas asignadas</text>
+<text x="695.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">CU-10 RF-12</text>
+<rect x="790" y="250" width="150" height="60" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="865.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Actualizar tarea\nestado/avance/repuestos</text>
+<text x="865.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">CU-10 RF-13/14</text>
+<line x1="240" y1="205" x2="105" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="240" y1="205" x2="255" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="240" y1="205" x2="405" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="740" y1="205" x2="695" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="740" y1="205" x2="865" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+</svg>

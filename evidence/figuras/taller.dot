@@ -1,0 +1,15 @@
+digraph {
+  graph [rankdir=TB, bgcolor="white", pad=.14, nodesep=.24, ranksep=.38];
+  node [shape=box, style="rounded,filled", fillcolor="#eaf2fa", color="#315775", fontname="DejaVu Sans", fontsize=12, margin=".10,.07"];
+  edge [color="#315775", fontname="DejaVu Sans", fontsize=10];
+  base [label="Administración · Supervisor o administrador\nCrea una orden abierta"];
+  asignar [label="Administración · Supervisor\nAsigna tarea pendiente y objetivo diario"];
+  avance [label="Trabajador · Mecánico asignado\nTarea en curso; la OT pasa a en curso"];
+  bloqueada [label="Tarea bloqueada"];
+  hecha [label="Tarea hecha"];
+  cierre [label="Administración · Supervisor\nCierra la OT en curso con tareas resueltas"];
+  base -> asignar -> avance;
+  avance -> hecha -> cierre;
+  avance -> bloqueada [label=" Bloquea"];
+  bloqueada -> avance [label=" Retoma", constraint=false];
+}

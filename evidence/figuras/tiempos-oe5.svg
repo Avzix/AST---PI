@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 460" width="650" height="460">
+<title>Tiempos pareados de llenado, OE5</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="14" fill="#172634">
+<rect x="92" y="19" width="10" height="10" fill="#194d78"/>
+<text x="110" y="29">Excel en computador</text>
+<circle cx="337" cy="24" r="5" fill="#8e420e"/>
+<text x="351" y="29">PWA en móvil</text>
+<path d="M90.00 46V410" stroke="#cbd5e1"/>
+<text x="90.00" y="429" text-anchor="middle">0</text>
+<path d="M179.17 46V410" stroke="#cbd5e1"/>
+<text x="179.17" y="429" text-anchor="middle">20</text>
+<path d="M268.33 46V410" stroke="#cbd5e1"/>
+<text x="268.33" y="429" text-anchor="middle">40</text>
+<path d="M357.50 46V410" stroke="#cbd5e1"/>
+<text x="357.50" y="429" text-anchor="middle">60</text>
+<path d="M446.67 46V410" stroke="#cbd5e1"/>
+<text x="446.67" y="429" text-anchor="middle">80</text>
+<path d="M535.83 46V410" stroke="#cbd5e1"/>
+<text x="535.83" y="429" text-anchor="middle">100</text>
+<path d="M625.00 46V410" stroke="#cbd5e1"/>
+<text x="625.00" y="429" text-anchor="middle">120</text>
+<text x="12" y="67">T1-02</text>
+<path d="M281.71 62H500.17" stroke="#64748b" stroke-width="1.5"/>
+<rect x="496.17" y="58" width="8" height="8" fill="#194d78"/>
+<circle cx="281.71" cy="62" r="4.5" fill="#8e420e"/>
+<text x="12" y="90">T1-03</text>
+<path d="M308.46 85H553.67" stroke="#64748b" stroke-width="1.5"/>
+<rect x="549.67" y="81" width="8" height="8" fill="#194d78"/>
+<circle cx="308.46" cy="85" r="4.5" fill="#8e420e"/>
+<text x="12" y="113">T1-04</text>
+<path d="M272.79 108H482.33" stroke="#64748b" stroke-width="1.5"/>
+<rect x="478.33" y="104" width="8" height="8" fill="#194d78"/>
+<circle cx="272.79" cy="108" r="4.5" fill="#8e420e"/>
+<text x="12" y="136">T1-05</text>
+<path d="M290.62 131H513.54" stroke="#64748b" stroke-width="1.5"/>
+<rect x="509.54" y="127" width="8" height="8" fill="#194d78"/>
+<circle cx="290.62" cy="131" r="4.5" fill="#8e420e"/>
+<text x="12" y="159">T1-06</text>
+<path d="M277.25 154H486.79" stroke="#64748b" stroke-width="1.5"/>
+<rect x="482.79" y="150" width="8" height="8" fill="#194d78"/>
+<circle cx="277.25" cy="154" r="4.5" fill="#8e420e"/>
+<text x="12" y="182">T1-07</text>
+<path d="M295.08 177H526.92" stroke="#64748b" stroke-width="1.5"/>
+<rect x="522.92" y="173" width="8" height="8" fill="#194d78"/>
+<circle cx="295.08" cy="177" r="4.5" fill="#8e420e"/>
+<text x="12" y="205">T1-08</text>
+<path d="M286.17 200H509.08" stroke="#64748b" stroke-width="1.5"/>
+<rect x="505.08" y="196" width="8" height="8" fill="#194d78"/>
+<circle cx="286.17" cy="200" r="4.5" fill="#8e420e"/>
+<text x="12" y="228">T1-09</text>
+<path d="M304.00 223H540.29" stroke="#64748b" stroke-width="1.5"/>
+<rect x="536.29" y="219" width="8" height="8" fill="#194d78"/>
+<circle cx="304.00" cy="223" r="4.5" fill="#8e420e"/>
+<text x="12" y="251">T1-10</text>
+<path d="M277.25 246H491.25" stroke="#64748b" stroke-width="1.5"/>
+<rect x="487.25" y="242" width="8" height="8" fill="#194d78"/>
+<circle cx="277.25" cy="246" r="4.5" fill="#8e420e"/>
+<text x="12" y="274">T1-11</text>
+<path d="M290.62 269H518.00" stroke="#64748b" stroke-width="1.5"/>
+<rect x="514.00" y="265" width="8" height="8" fill="#194d78"/>
+<circle cx="290.62" cy="269" r="4.5" fill="#8e420e"/>
+<text x="12" y="297">T1-12</text>
+<path d="M268.33 292H477.88" stroke="#64748b" stroke-width="1.5"/>
+<rect x="473.88" y="288" width="8" height="8" fill="#194d78"/>
+<circle cx="268.33" cy="292" r="4.5" fill="#8e420e"/>
+<text x="12" y="320">T1-13</text>
+<path d="M299.54 315H544.75" stroke="#64748b" stroke-width="1.5"/>
+<rect x="540.75" y="311" width="8" height="8" fill="#194d78"/>
+<circle cx="299.54" cy="315" r="4.5" fill="#8e420e"/>
+<text x="12" y="343">T1-14</text>
+<path d="M286.17 338H504.62" stroke="#64748b" stroke-width="1.5"/>
+<rect x="500.62" y="334" width="8" height="8" fill="#194d78"/>
+<circle cx="286.17" cy="338" r="4.5" fill="#8e420e"/>
+<text x="12" y="366">T1-15</text>
+<path d="M295.08 361H531.38" stroke="#64748b" stroke-width="1.5"/>
+<rect x="527.38" y="357" width="8" height="8" fill="#194d78"/>
+<circle cx="295.08" cy="361" r="4.5" fill="#8e420e"/>
+<text x="12" y="389">T1-16</text>
+<path d="M281.71 384H495.71" stroke="#64748b" stroke-width="1.5"/>
+<rect x="491.71" y="380" width="8" height="8" fill="#194d78"/>
+<circle cx="281.71" cy="384" r="4.5" fill="#8e420e"/>
+<text x="357.5" y="451" text-anchor="middle">Tiempo de llenado (segundos)</text>
+</g></svg>

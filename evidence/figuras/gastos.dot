@@ -1,0 +1,14 @@
+digraph {
+  graph [rankdir=TB, bgcolor="white", pad=.14, nodesep=.3, ranksep=.36];
+  node [shape=box, style="rounded,filled", fillcolor="#eaf2fa", color="#315775", fontname="DejaVu Sans", fontsize=12, margin=".10,.07"];
+  edge [color="#315775", fontname="DejaVu Sans", fontsize=10];
+  crear [label="Trabajador · Chofer\nIngresa y guarda el gasto"];
+  pendiente [label="API · Valida y registra\nGasto pendiente + auditoría"];
+  decidir [label="Administración · Supervisor o administrador\nSelecciona el gasto y decide"];
+  validar [shape=diamond, fillcolor="#fff3d8", label="¿Pendiente y, si se rechaza,\ncon motivo?"];
+  bloqueo [label="Operación denegada\nSin cambio de estado"];
+  fin [label="Aprobado o rechazado\nActualización + auditoría"];
+  crear -> pendiente -> decidir -> validar;
+  validar -> bloqueo [label=" No"];
+  validar -> fin [label=" Sí"];
+}

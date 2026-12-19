@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#51697a"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}</style><rect width="100%" height="100%" fill="white"/>
+<text x="520" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#172634">Árbol de navegación — PWA Administración</text>
+<rect x="445" y="55" width="150" height="50" rx="8" ry="8" fill="#f8fafc" stroke="#35516b" stroke-width="1.2"/>
+<text x="520.0" y="77" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Inicio / Login</text>
+<text x="520.0" y="95" text-anchor="middle" font-size="10.5" fill="#223">AC-SUP o AC-ADM</text>
+<rect x="70" y="150" width="900" height="55" rx="8" ry="8" fill="#f3f7ed" stroke="#5d7a3a" stroke-width="1.2"/>
+<text x="520.0" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Barra de módulos</text>
+<text x="520.0" y="190" text-anchor="middle" font-size="10.5" fill="#223">Reportes · Gastos · Compras · Taller · Catálogos (ADM)</text>
+<line x1="520" y1="105" x2="520" y2="150" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="30" y="250" width="150" height="110" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="105.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Reportes</text>
+<text x="105.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">Filtro mes/vehículo</text>
+<text x="105.0" y="306" text-anchor="middle" font-size="10.5" fill="#223">Resumen mensual</text>
+<text x="105.0" y="322" text-anchor="middle" font-size="10.5" fill="#223">Exportar CSV</text>
+<text x="105.0" y="338" text-anchor="middle" font-size="10.5" fill="#223">CU-13/14</text>
+<rect x="200" y="250" width="150" height="110" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="275.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Gastos</text>
+<text x="275.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">Listado</text>
+<text x="275.0" y="306" text-anchor="middle" font-size="10.5" fill="#223">Resolver pendiente</text>
+<text x="275.0" y="322" text-anchor="middle" font-size="10.5" fill="#223">Aprobar/Rechazar</text>
+<text x="275.0" y="338" text-anchor="middle" font-size="10.5" fill="#223">CU-12</text>
+<rect x="370" y="250" width="170" height="110" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="455.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Compras</text>
+<text x="455.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">Registrar compra</text>
+<text x="455.0" y="306" text-anchor="middle" font-size="10.5" fill="#223">Historial precios</text>
+<text x="455.0" y="322" text-anchor="middle" font-size="10.5" fill="#223">Corregir precio (ADM)</text>
+<text x="455.0" y="338" text-anchor="middle" font-size="10.5" fill="#223">CU-07/08</text>
+<rect x="560" y="250" width="190" height="120" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="655.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Taller</text>
+<text x="655.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">Crear OT (SUP/ADM)</text>
+<text x="655.0" y="306" text-anchor="middle" font-size="10.5" fill="#223">Asignar tarea (SUP)</text>
+<text x="655.0" y="322" text-anchor="middle" font-size="10.5" fill="#223">Filtrar tareas</text>
+<text x="655.0" y="338" text-anchor="middle" font-size="10.5" fill="#223">Cerrar OT (SUP)</text>
+<text x="655.0" y="354" text-anchor="middle" font-size="10.5" fill="#223">CU-09/11</text>
+<rect x="770" y="250" width="150" height="110" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="845.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Catálogos (ADM)</text>
+<text x="845.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">Crear/listar</text>
+<text x="845.0" y="306" text-anchor="middle" font-size="10.5" fill="#223">vehículos/proveedores</text>
+<text x="845.0" y="322" text-anchor="middle" font-size="10.5" fill="#223">repuestos</text>
+<text x="845.0" y="338" text-anchor="middle" font-size="10.5" fill="#223">CU-06</text>
+<rect x="940" y="250" width="70" height="110" rx="8" ry="8" fill="#fff7ed" stroke="#b46a2a" stroke-width="1.2"/>
+<text x="975.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Salir</text>
+<text x="975.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">Cierra</text>
+<text x="975.0" y="306" text-anchor="middle" font-size="10.5" fill="#223">sesión</text>
+<line x1="520" y1="205" x2="105" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="520" y1="205" x2="275" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="520" y1="205" x2="455" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="520" y1="205" x2="655" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="520" y1="205" x2="845" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="520" y1="205" x2="975" y2="250" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+</svg>

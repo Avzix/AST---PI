@@ -1,7 +1,7 @@
 # AST - Sistema de control operativo (PPC)
 
 Prototipo PPC (1 persona) para AST Transportes: control de gastos de combustible/viáticos, compras/repuestos y gestión de OT/tareas de taller.
-Alcance MVP: 2 PWA (Trabajador / Administración) + API REST + BD.
+El MVP entrega dos PWA: **Trabajador** y **Administración**. Ambas comparten una API REST FastAPI y una base de datos SQLite. El [alcance](docs/04_alcance_mvp_y_actores.md) define los seis flujos F1–F6.
 
 ## Estado
 - Plan y documentación base: `docs/`
@@ -55,9 +55,9 @@ export AST_DEMO_PASSWORD
 AST_URL=http://127.0.0.1:8765 CHROME_PATH=/usr/bin/google-chrome npm run test:browser
 ```
 
-Si Chrome está en otra ruta, ajuste `CHROME_PATH`. La prueba ejecuta F1–F6 a 360×800 y 1366×768, verifica la descarga CSV y genera `validation/browser.json` y cuatro imágenes en `evidence/capturas/`. Los comandos de prueba actualizan los reportes y las capturas de ese clon.
+Si Chrome está en otra ruta, ajuste `CHROME_PATH`. La prueba ejecuta F1–F6 a 360×800 y 1366×768, verifica la descarga CSV y genera `validation/browser.json` y las imágenes del [catálogo de capturas](evidence/capturas/README.md). Los comandos actualizan los reportes y las capturas de ese clon.
 
-Para revisión manual, abra [Trabajador](http://127.0.0.1:8765/app-trabajador/) (`cho@demo.test`, `mec@demo.test`) o [Administración](http://127.0.0.1:8765/app-admin/) (`sup@demo.test`, `adm@demo.test`) con la contraseña de demo. Detenga el servidor con `Ctrl+C` al terminar. El cronometraje humano K=30 es una [medición aparte](docs/08_ejecucion_mediciones.md).
+Para revisión manual, abra [Trabajador](http://127.0.0.1:8765/app-trabajador/) (`cho@demo.test`, `mec@demo.test`) o [Administración](http://127.0.0.1:8765/app-admin/) (`sup@demo.test`, `adm@demo.test`) con la contraseña de demo. Detenga el servidor con `Ctrl+C` al terminar. El cronometraje humano de 15 pares de registro de combustible es una [medición aparte](docs/08_ejecucion_mediciones.md).
 
 ## Reproducir medición de línea base (Excel)
 Requiere Python 3 (stdlib, sin dependencias) y acceso autorizado a las planillas originales, que no forman parte del repositorio. No es un requisito para las pruebas del MVP.
@@ -72,11 +72,12 @@ Salidas:
 - `evidence/baseline_excel/diesel_anonimizado.csv`
 - `evidence/baseline_excel/OP_AST_MARZO_2026_ANONIMIZADO.xlsx`
 - `evidence/baseline_excel/anonimizacion_marzo.md`
-- Plantillas de cronometraje K=30: `plantilla_medicion_k30.csv`, `plantilla_comparacion_k30.csv`
+
+El [registro de cronometraje](evidence/baseline_excel/cronometraje_excel_mvp.csv) contiene los tiempos reportados y la selección de pares para el OE5. La [plantilla de captura](evidence/baseline_excel/plantilla_comparacion_k15.csv) incluye los campos para documentar las condiciones de medición.
 
 ## Estructura
 - `docs/` decisiones, rúbrica checklist, fuentes, RF/RNF, matriz trazabilidad, metodología.
-- `control/` work-order y perfil.
+- `control/` ficha de control (`work-order.json`).
 - `scripts/` medición y verificación.
 - `evidence/` evidencia baseline/resultados.
 - `backend/`, `app-trabajador/`, `app-admin/`, `ui/`, `tests/`, `validation/`: código, pruebas y resultados reproducibles.

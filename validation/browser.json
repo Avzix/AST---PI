@@ -14,7 +14,18 @@
         "F6"
       ],
       "csv": true,
-      "browser": "158.0.8127.107"
+      "browser": "158.0.8127.107",
+      "captures": [
+        "evidence/capturas/f1-combustible-confirmado-360.png",
+        "evidence/capturas/f2-gasto-trabajador-360.png",
+        "evidence/capturas/f3-historial-precios-360.png",
+        "evidence/capturas/f4-tarea-asignada-360.png",
+        "evidence/capturas/f5-avance-mecanico-360.png",
+        "evidence/capturas/f5-orden-cerrada-360.png",
+        "evidence/capturas/f6-gasto-pendiente-360.png",
+        "evidence/capturas/f6-gasto-aprobado-360.png",
+        "evidence/capturas/f6-reporte-filtrado-360.png"
+      ]
     },
     {
       "viewport": [
@@ -30,7 +41,18 @@
         "F6"
       ],
       "csv": true,
-      "browser": "158.0.8127.107"
+      "browser": "158.0.8127.107",
+      "captures": [
+        "evidence/capturas/f1-combustible-confirmado-1366.png",
+        "evidence/capturas/f2-gasto-trabajador-1366.png",
+        "evidence/capturas/f3-historial-precios-1366.png",
+        "evidence/capturas/f4-tarea-asignada-1366.png",
+        "evidence/capturas/f5-avance-mecanico-1366.png",
+        "evidence/capturas/f5-orden-cerrada-1366.png",
+        "evidence/capturas/f6-gasto-pendiente-1366.png",
+        "evidence/capturas/f6-gasto-aprobado-1366.png",
+        "evidence/capturas/f6-reporte-filtrado-1366.png"
+      ]
     }
   ]
 }

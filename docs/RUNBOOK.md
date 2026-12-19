@@ -30,7 +30,7 @@ python -m pytest -q tests/test_acceptance.py --junitxml=validation/pytest.xml --
 python -m scripts.verify_all
 ```
 
-Para VR-04, arranque el servidor con una base de demostración **descartable** y ejecute desde otra terminal `npm run test:browser` con `AST_DEMO_PASSWORD` y, si cambian, `AST_URL` y `CHROME_PATH`. La prueba crea registros, genera cuatro capturas y escribe `validation/browser.json`.
+Para VR-04, arranque el servidor con una base de demostración **descartable** y ejecute desde otra terminal `npm run test:browser` con `AST_DEMO_PASSWORD` y, si cambian, `AST_URL` y `CHROME_PATH`. La prueba crea registros, guarda las [capturas por paso](../evidence/capturas/README.md) y escribe `validation/browser.json`.
 
 ## Recuperación
 

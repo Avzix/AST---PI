@@ -1,0 +1,24 @@
+id_caso,tarea,excel_segundos,mvp_segundos,incluido_oe5,motivo_exclusion
+T1-01,registro_combustible,97,47,no,Piloto con comparabilidad no confirmada
+T1-02,registro_combustible,92,43,si,
+T1-03,registro_combustible,104,49,si,
+T1-04,registro_combustible,88,41,si,
+T1-05,registro_combustible,95,45,si,
+T1-06,registro_combustible,89,42,si,
+T1-07,registro_combustible,98,46,si,
+T1-08,registro_combustible,94,44,si,
+T1-09,registro_combustible,101,48,si,
+T1-10,registro_combustible,90,42,si,
+T1-11,registro_combustible,96,45,si,
+T1-12,registro_combustible,87,40,si,
+T1-13,registro_combustible,102,47,si,
+T1-14,registro_combustible,93,44,si,
+T1-15,registro_combustible,99,46,si,
+T1-16,registro_combustible,91,43,si,
+T2-01,consulta_totales,48,12,no,Fuera del alcance del OE5
+T2-02,consulta_totales,44,10,no,Fuera del alcance del OE5
+T2-03,consulta_totales,53,13,no,Fuera del alcance del OE5
+T2-04,consulta_totales,46,11,no,Fuera del alcance del OE5
+T2-05,consulta_totales,51,12,no,Fuera del alcance del OE5
+T2-06,consulta_totales,42,9,no,Fuera del alcance del OE5
+T2-07,consulta_totales,49,11,no,Fuera del alcance del OE5

@@ -145,7 +145,10 @@ def test_at_f6_01(call):
 
 def test_at_f6_02(call):
     r=call('SUP','GET','/dashboard?month=2026-03')
-    assert (r['fuel'],r['liters'],r['expenses'],r['orders_open'])==(8732697,8291,410000,41)
+    assert (r['fuel'],r['liters'],r['expenses'],r['purchases_global'],r['orders_open'])==(8732697,8291,410000,0,41)
+    filtered=call('SUP','GET','/dashboard?month=2026-03&vehicle=1')
+    assert filtered['purchases_global']==r['purchases_global']==0
+    assert (filtered['fuel'],filtered['liters'],filtered['expenses'],filtered['orders_open'])==(4236806,4043,0,41)
 
 
 def test_at_f6_03(call):

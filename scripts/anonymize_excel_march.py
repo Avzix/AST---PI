@@ -8,6 +8,7 @@ import zipfile
 from collections import Counter
 from html import escape, unescape
 from pathlib import Path
+from posixpath import normpath
 from xml.etree import ElementTree as ET
 
 NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
@@ -61,6 +62,29 @@ def load_parts(path):
             data = z.read(name)
             parts[name] = data.decode("utf-8") if name.endswith((".xml", ".rels")) else data
     return parts, sheet_paths, sst
+
+
+def strip_document_metadata(parts):
+    """Remove document properties and optional Google workbook metadata."""
+    removed = {name for name in parts if name.startswith("docProps/") or name == "xl/metadata"}
+    for name in removed:
+        del parts[name]
+
+    for name, base in (("_rels/.rels", ""), ("xl/_rels/workbook.xml.rels", "xl/")):
+        relationships = ET.fromstring(parts[name])
+        for item in list(relationships):
+            target = item.get("Target", "")
+            path = normpath(target.lstrip("/") if target.startswith("/") else base + target)
+            if path in removed:
+                relationships.remove(item)
+        parts[name] = ET.tostring(relationships, encoding="utf-8", xml_declaration=True)
+
+    name = "[Content_Types].xml"
+    content_types = ET.fromstring(parts[name])
+    for item in list(content_types):
+        if item.get("PartName", "").lstrip("/") in removed:
+            content_types.remove(item)
+    parts[name] = ET.tostring(content_types, encoding="utf-8", xml_declaration=True)
 
 
 def split_ref(ref):
@@ -305,9 +329,12 @@ def main():
         '<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '
         'count="0" uniqueCount="0"/>'
     )
+    strip_document_metadata(parts)
     with zipfile.ZipFile(SOURCE) as source_zip, zipfile.ZipFile(OUT, "w") as output_zip:
         for item in source_zip.infolist():
-            data = parts.get(item.filename, source_zip.read(item.filename))
+            if item.filename not in parts:
+                continue
+            data = parts[item.filename]
             if isinstance(data, str):
                 data = data.encode("utf-8")
             output_zip.writestr(item, data)
@@ -321,6 +348,7 @@ def main():
         f"- Salida: `{OUT.relative_to(ROOT)}`.",
         "- Seudónimos deterministas SHA1 de 4 caracteres; sin tabla original→seudónimo en la entrega.",
         "- `sharedStrings.xml` quedó vacío; todas las celdas de texto usan `inlineStr`.",
+        "- Se eliminaron las propiedades del documento (incluidos autor y última modificación) y los metadatos opcionales de Google, junto con sus referencias internas.",
         "",
         "## Celdas transformadas",
         "",

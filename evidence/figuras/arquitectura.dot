@@ -1,0 +1,16 @@
+digraph {
+  graph [rankdir=TB, bgcolor="white", pad=.15, nodesep=.28, ranksep=.38];
+  node [shape=box, style="rounded,filled", fillcolor="#eaf2fa", color="#315775", fontname="DejaVu Sans", fontsize=12, margin=".14,.08"];
+  edge [color="#315775", fontname="DejaVu Sans", fontsize=10];
+  trabajador [label="PWA Trabajador\nChofer y mecánico"];
+  admin [label="PWA Administración\nSupervisor y administrador"];
+  api [label="API REST · FastAPI\nValidación, roles y reglas de negocio"];
+  bd [shape=cylinder, label="SQLite\nRegistros y auditoría"];
+  seed [label="Semilla de demostración\nExtracto seudonimizado"];
+  {rank=same; trabajador; admin}
+  trabajador -> api [label=" HTTP local + JWT"];
+  admin -> api [label=" HTTP local + JWT"];
+  api -> bd [label=" Operación y auditoría"];
+  {rank=same; seed; bd}
+  seed -> bd [label=" Carga inicial "];
+}

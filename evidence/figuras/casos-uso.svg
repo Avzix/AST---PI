@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#51697a"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="490" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#172634">Casos de uso del MVP AST (F1–F6)</text>
+<rect x="250" y="50" width="480" height="430" rx="12" fill="#fbfdff" stroke="#7b93a8"/>
+<text x="490" y="72" text-anchor="middle" font-size="12" fill="#445">Sistema PWA AST (API + SQLite)</text>
+<rect x="40" y="110" width="150" height="58" rx="8" ry="8" fill="#fff7ed" stroke="#b46a2a" stroke-width="1.2"/>
+<text x="115.0" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Chofer</text>
+<text x="115.0" y="150" text-anchor="middle" font-size="10.5" fill="#223">AC-CHO</text>
+<rect x="40" y="250" width="150" height="58" rx="8" ry="8" fill="#fff7ed" stroke="#b46a2a" stroke-width="1.2"/>
+<text x="115.0" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Mecánico</text>
+<text x="115.0" y="290" text-anchor="middle" font-size="10.5" fill="#223">AC-MEC</text>
+<rect x="790" y="140" width="150" height="58" rx="8" ry="8" fill="#f3f7ed" stroke="#5d7a3a" stroke-width="1.2"/>
+<text x="865.0" y="162" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Supervisor</text>
+<text x="865.0" y="180" text-anchor="middle" font-size="10.5" fill="#223">AC-SUP</text>
+<rect x="790" y="290" width="150" height="58" rx="8" ry="8" fill="#f3f7ed" stroke="#5d7a3a" stroke-width="1.2"/>
+<text x="865.0" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">Administrador</text>
+<text x="865.0" y="330" text-anchor="middle" font-size="10.5" fill="#223">AC-ADM</text>
+<rect x="300" y="95" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="385.0" y="117" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-01 Iniciar sesión</text>
+<text x="385.0" y="135" text-anchor="middle" font-size="10.5" fill="#223">Todos</text>
+<rect x="300" y="155" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="385.0" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-02 Registrar combustible</text>
+<text x="385.0" y="195" text-anchor="middle" font-size="10.5" fill="#223">RF-01/02</text>
+<rect x="300" y="215" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="385.0" y="237" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-03 Consultar cargas</text>
+<text x="385.0" y="255" text-anchor="middle" font-size="10.5" fill="#223">RF-03</text>
+<rect x="300" y="275" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="385.0" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-04 Registrar gasto</text>
+<text x="385.0" y="315" text-anchor="middle" font-size="10.5" fill="#223">RF-04/05</text>
+<rect x="300" y="335" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="385.0" y="357" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-05 Ver estado gasto</text>
+<text x="385.0" y="375" text-anchor="middle" font-size="10.5" fill="#223">RF-06</text>
+<rect x="520" y="95" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="605.0" y="117" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-06 Gestionar catálogos</text>
+<text x="605.0" y="135" text-anchor="middle" font-size="10.5" fill="#223">RF-07</text>
+<rect x="520" y="155" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="605.0" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-07 Registrar compra</text>
+<text x="605.0" y="195" text-anchor="middle" font-size="10.5" fill="#223">RF-08</text>
+<rect x="520" y="215" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="605.0" y="237" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-08 Precios repuesto</text>
+<text x="605.0" y="255" text-anchor="middle" font-size="10.5" fill="#223">RF-09</text>
+<rect x="520" y="275" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="605.0" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-09 Crear OT/asignar</text>
+<text x="605.0" y="315" text-anchor="middle" font-size="10.5" fill="#223">RF-10/11/12</text>
+<rect x="520" y="335" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="605.0" y="357" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-10 Actualizar tarea</text>
+<text x="605.0" y="375" text-anchor="middle" font-size="10.5" fill="#223">RF-13/14</text>
+<rect x="520" y="395" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="605.0" y="417" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-11 Cerrar OT</text>
+<text x="605.0" y="435" text-anchor="middle" font-size="10.5" fill="#223">RF-15</text>
+<rect x="300" y="395" width="170" height="45" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="385.0" y="417" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-12 Resolver gasto</text>
+<text x="385.0" y="435" text-anchor="middle" font-size="10.5" fill="#223">RF-16</text>
+<rect x="410" y="445" width="170" height="30" rx="8" ry="8" fill="#eef6ff" stroke="#35516b" stroke-width="1.2"/>
+<text x="495.0" y="467" text-anchor="middle" font-size="13" font-weight="700" fill="#172634">CU-13 Tablero / CU-14 CSV</text>
+<text x="495.0" y="485" text-anchor="middle" font-size="10.5" fill="#223">RF-17/18</text>
+<line x1="190" y1="130" x2="300" y2="117" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="190" y1="140" x2="300" y2="177" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="190" y1="150" x2="300" y2="237" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="190" y1="160" x2="300" y2="297" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="190" y1="170" x2="300" y2="357" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="190" y1="279" x2="300" y2="117" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="190" y1="290" x2="300" y2="357" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="165" x2="690" y2="117" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="170" x2="690" y2="237" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="180" x2="690" y2="297" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="190" x2="690" y2="417" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="200" x2="470" y2="417" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="210" x2="580" y2="460" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="315" x2="690" y2="117" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="320" x2="690" y2="177" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="330" x2="690" y2="237" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="340" x2="690" y2="297" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="350" x2="470" y2="417" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="790" y1="360" x2="580" y2="460" stroke="#51697a" stroke-width="1.2" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,34 @@
+digraph {
+  graph [rankdir=TB, bgcolor="white", pad=.14, nodesep=.18, ranksep=.46];
+  node [shape=box, style="rounded,filled", fillcolor="#eaf2fa", color="#315775", fontname="DejaVu Sans", fontsize=11, margin=".08,.06"];
+  edge [color="#315775", fontname="DejaVu Sans", fontsize=9, arrowsize=.65];
+  users [label="Usuario"];
+  vehicles [label="Vehículo"];
+  fuel [label="Carga"];
+  expenses [label="Gasto"];
+  audit [label="Auditoría"];
+  orders [label="Orden de trabajo"];
+  tasks [label="Tarea"];
+  usage [label="Consumo"];
+  parts [label="Repuesto"];
+  items [label="Ítem de compra"];
+  purchases [label="Compra"];
+  suppliers [label="Proveedor"];
+  {rank=same; users; vehicles; suppliers}
+  {rank=same; audit; fuel; expenses; orders; purchases}
+  {rank=same; tasks; parts}
+  {rank=same; usage; items}
+  users -> audit [label=" actor"];
+  users -> fuel [label=" autor opc."];
+  users -> expenses [label=" autor"];
+  vehicles -> fuel;
+  vehicles -> expenses [label=" opc."];
+  vehicles -> orders;
+  orders -> tasks;
+  users -> tasks [label=" asignado / editor opc."];
+  tasks -> usage;
+  parts -> usage;
+  parts -> items;
+  purchases -> items;
+  suppliers -> purchases;
+}

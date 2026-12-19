@@ -4,6 +4,7 @@
 - Salida: `evidence/baseline_excel/OP_AST_MARZO_2026_ANONIMIZADO.xlsx`.
 - Seudónimos deterministas SHA1 de 4 caracteres; sin tabla original→seudónimo en la entrega.
 - `sharedStrings.xml` quedó vacío; todas las celdas de texto usan `inlineStr`.
+- Se eliminaron las propiedades del documento (incluidos autor y última modificación) y los metadatos opcionales de Google, junto con sus referencias internas.
 
 ## Celdas transformadas
 

@@ -217,7 +217,7 @@ def main():
         lines.append('')
     lines += ['## Observaciones de calidad (evidencia D2/D6)',
               '- RUT proveedor ausente en 100% registros DIESEL.',
-              '- No existen campos de comprobante, odómetro ni chofer en hoja DIESEL.',
+              '- La hoja DIESEL contiene el campo FOLIO; no incluye odómetro ni chofer.',
               f"- Diferencia entre suma DIESEL y CONS.DIESEL REAL (Feb {pct(summary[0]['delta_diesel_vs_cons_pct'])}%; Mar {pct(summary[1]['delta_diesel_vs_cons_pct'])}%): requiere regla de negocio/conciliación (no asumir causa).",
               '- CONS de marzo titula "AST TRANSPORTES MARZO 2025" (inconsistencia de periodo).',
               '- No hay hojas de OT mecánica, repuestos/precio real ni viáticos detallados: módulos nuevos se validan con datos semilla + AT.',
